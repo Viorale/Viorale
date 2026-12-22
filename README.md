@@ -2,14 +2,15 @@
 
 **IT-Systemintegration (FISI) · Linux · Automatisierung**
 
-Ich baue eine Lösung um sämtliche Anwendung mit OpenSource Lösungen zu Hosten.
-Der Fokus liegt auf Sicherheit und Automatisierung 
+Ich entwickle eine System Umgebung, auf der sämtliche Anwendungen mit Open-Source-Lösungen in Containern 🐳 Gehostet werden. 
+Im Mittelpunkt stehen Sicherheit und Automatisierung: Bereitstellung, Updates und Konfiguration laufen möglichst automatisiert ab, sodass jede Änderung nachvollziehbar dokumentiert ist und sich bei Bedarf wiederholen lässt. 
+Gleichzeitig halten eine klare Trennung der Systeme und regelmäßige Updates sowie Überwachung die Angriffsfläche klein und begrenzen den Schaden, falls ein Container kompromittiert werden würde. 
+So entsteht eine Infrastruktur, die unabhängig, reproduzierbar und gut wartbar ist.
 
 ## 🧭 Über mich
 
 - 💼 Ca. 2 Jahre Berufserfahrung in der IT
-- 🐧 Betrieblich Aktuell: Aufbau einer Linux-Infrastruktur auf Open-Source-Basis
-- 🔧 Schwerpunkt: Automatisierung mit Ansible, Docker, GitLab CI und n8n
+- 🐧 Betrieblich Aktuell: Aufbau einer Container basierten Infrastruktur auf Open-Source-Basis. Sowie einer Trennung einzelner Pod Gruppen in VMs
 - 📚 Neben Projekte Aktuell: NixOS bassierte Home Distro sowie die Integration eines Hermes Agents
 
 ## 🛠️ Tech-Stack
@@ -26,6 +27,7 @@ Der Fokus liegt auf Sicherheit und Automatisierung
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 ![NixOS](https://img.shields.io/badge/NixOS-5277C3?style=for-the-badge&logo=nixos&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![nginx](https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
 **Betriebene Anwendungen:** Nextcloud · flask · WordPress · GitLab - Nginx 
