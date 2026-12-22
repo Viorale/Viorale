@@ -4,9 +4,9 @@
 
 Ich entwickle eine System Umgebung, auf der sämtliche Anwendungen mit Open-Source-Lösungen in Containern 🐳 Gehostet werden. 
 
-Im Mittelpunkt stehen Sicherheit und Automatisierung: Bereitstellung, Updates und Konfiguration laufen möglichst automatisiert ab, sodass jede Änderung nachvollziehbar dokumentiert ist und sich bei Bedarf wiederholen lässt. 
-Gleichzeitig halten eine klare Trennung der Systeme und regelmäßige Updates sowie Überwachung die Angriffsfläche klein und begrenzen den Schaden, falls ein Container kompromittiert werden würde. 
-So entsteht eine Infrastruktur, die unabhängig, reproduzierbar und gut wartbar ist.
+Sicherheit und Automatisierung bilden den Kern meiner Lösung. Bereitstellung, Updates und Konfiguration laufen möglichst automatisiert ab. So ist jede Änderung nachvollziehbar dokumentiert und bei Bedarf wiederholbar.
+
+Eine klare Trennung der Systeme und regelmäßige Updates halten die Angriffsfläche klein. Die Trennung begrenzt auch den Schaden, falls ein Container kompromittiert wird. Eine Überwachung hilft, Angriffe früh zu erkennen. So entsteht eine unabhängige, reproduzierbare und gut wartbare Infrastruktur.
 
 ## 🧭 Über mich
 
