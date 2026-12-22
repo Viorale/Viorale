@@ -11,7 +11,7 @@ So entsteht eine Infrastruktur, die unabhängig, reproduzierbar und gut wartbar 
 
 - 💼 Ca. 2 Jahre Berufserfahrung in der IT
 - 🐧 Betrieblich Aktuell: Aufbau einer Container basierten Infrastruktur auf Open-Source-Basis. Sowie einer Trennung einzelner Pod Gruppen in VMs
-- 📚 Neben Projekte Aktuell: NixOS bassierte Home Distro sowie die Integration eines Hermes Agents
+- 📚 Neben Projekte Aktuell: NixOS bassierte Home Distro sowie entwicklung einzlner Agentic AI Lösungen
 
 ## 🛠️ Tech-Stack
 
