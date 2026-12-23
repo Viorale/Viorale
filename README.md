@@ -2,9 +2,9 @@
 
 **IT-Systemintegration (FISI) · Linux · Automatisierung**
 
-Ich entwickle eine System Umgebung, auf der sämtliche Anwendungen mit Open-Source-Lösungen in Containern 🐳 Gehostet werden. 
+Ich entwickle eine System Umgebung, auf der sämtliche Anwendungen in Containern 🐳 Gehostet werden. 
 
-Sicherheit und Automatisierung bilden den Kern meiner Lösung. Bereitstellung, Updates und Konfiguration laufen möglichst automatisiert ab. So ist jede Änderung nachvollziehbar dokumentiert und bei Bedarf wiederholbar.
+Sicherheit und Automatisierung bilden den Kern meiner Lösung. Updates und wiederholende Konfigurationen laufen möglichst automatisiert ab. so das jede Änderung nachvollziehbar dokumentiert und bei Bedarf wiederholbar ist.
 
 Eine klare Trennung der Systeme und regelmäßige Updates halten die Angriffsfläche klein. Die Trennung begrenzt auch den Schaden, falls ein Container kompromittiert wird. Eine Überwachung hilft, Angriffe früh zu erkennen. So entsteht eine unabhängige, reproduzierbare und gut wartbare Infrastruktur.
 
