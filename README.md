@@ -16,7 +16,7 @@ Eine klare Trennung der Systeme und regelmäßige Updates halten die Angriffsfl�
 
 ## 🛠️ Tech-Stack
 
-**Automatisierung**
+**Automatisierung $ Hosting**
 
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
